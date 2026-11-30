@@ -400,6 +400,30 @@ a { color: inherit; text-decoration: none; }
   padding-inline: var(--gutter);
 }
 
+/* 開催終了のお知らせ。開催レポートへの導線はここだけに置く。
+   ロゴより目立たないよう、白地に細い枠で控えめに組む */
+.hero-notice {
+  margin-bottom: clamp(20px, 3vw, 32px);
+  padding: 12px 18px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+  box-shadow: 0 6px 18px -12px rgba(33, 29, 51, 0.25);
+  color: var(--ink-soft);
+  text-align: center;
+  font-size: var(--fs-sm);
+  line-height: 1.7;
+}
+.hero-notice a {
+  margin-left: 0.6em;
+  color: var(--magenta);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+}
+.hero-notice a:hover { text-decoration-thickness: 2px; }
+
 /* 左右カラムは上端・下端とも揃える。
    背の低い左カラムは SNS 行を下端に寄せて、右の写真と底辺を合わせる */
 .hero-main {
